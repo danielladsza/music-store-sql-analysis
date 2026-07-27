@@ -41,4 +41,3 @@ This project analyzes the Chinook music store database using SQL. The objective 
 ## Files
 
 - `queries.sql` – All SQL queries
-- `screenshots/` – Query outputs
